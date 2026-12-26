@@ -1,0 +1,9 @@
+{
+  "name": "agent-hub",
+  "version": "1.0.0",
+  "description": "Pi skills marketplace for the agent harness",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
