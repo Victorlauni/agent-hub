@@ -1,0 +1,10 @@
+FROM qwen3.5:9b
+
+# Tuned for local Pi coding agent on RTX 4070 Ti (12 GB VRAM, <=90% cap)
+# With OLLAMA_FLASH_ATTENTION=1, OLLAMA_KV_CACHE_TYPE=q8_0, and OLLAMA_GPU_OVERHEAD=1.5 GiB,
+# 131072 (128K) keeps >=1.2-1.5 GiB VRAM free for Windows/OS (offloading overflow layers to RAM if needed).
+PARAMETER num_ctx 131072
+PARAMETER temperature 0.6
+PARAMETER top_p 0.95
+PARAMETER top_k 20
+PARAMETER presence_penalty 0.5

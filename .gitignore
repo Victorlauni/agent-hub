@@ -1,0 +1,9 @@
+.scratch/
+tmp/
+node_modules/
+*.log
+*.tmp
+sessions/
+telemetry/
+runtime/
+auth.json

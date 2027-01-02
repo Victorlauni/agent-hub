@@ -1,0 +1,43 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultProvider": "ollama",
+  "defaultModel": "qwen3.5-code:9b",
+  "defaultThinkingLevel": "medium",
+  "modelThinkingLevels": {
+    "ollama/qwen3.5-code:9b": "medium",
+    "ollama/qwen3.5:9b": "medium"
+  },
+  "defaultTools": [
+    "read",
+    "edit",
+    "write",
+    "bash",
+    "grep",
+    "find",
+    "ls"
+  ],
+  "packages": [
+    "npm:@ollama/pi"
+  ],
+  "extensions": [
+    "-builtin:mcp",
+    "-builtin:codemode",
+    "-builtin:tool-search",
+    "-builtin:llama.cpp"
+  ],
+  "enableSkillCommands": false,
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 24576,
+    "keepRecentTokens": 16384
+  },
+  "branchSummary": {
+    "reserveTokens": 12288
+  },
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "tuiMode": "fullscreen",
+  "fullscreenExitOutput": "transcript",
+  "fullscreenScrollbar": "auto"
+}
